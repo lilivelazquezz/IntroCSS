@@ -1,4 +1,4 @@
-h1 {color: blue; 
+/*h1 {color: blue; 
     font-size: 30px;
    }
 
@@ -21,10 +21,10 @@ p { color: green;
 .colorPageThree {
     background-color: light blue;
 }
-
+*/
 /**** animation *****/
 
-.box {
+.square {
   width: 200px;
   height: 200px;
   background-color: red;
