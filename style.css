@@ -12,16 +12,17 @@ p { color: green;
   }
 
 /*background color by page */
-/*.colorPageOne {
-    background-color: light green;
+
+body.colorPageOne {
+    background-color: #3cb37180;
 }
-.colorPageTwo {
-    background-color: light pink;
+body.colorPageTwo {
+    background-color: #ee82ee80;
 }
-.colorPageThree {
-    background-color: light blue;
+body.colorPageThree {
+    background-color: #f4f4f9;
 }
-*/
+
 /**** animation *****/
 
 .box {
