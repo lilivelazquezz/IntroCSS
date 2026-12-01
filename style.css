@@ -1,4 +1,4 @@
-/*h1 {color: blue; 
+h1 {color: blue; 
     font-size: 30px;
    }
 
@@ -12,6 +12,7 @@ p { color: green;
   }
 
 /*background color by page */
+//USE hex color picker. Google it, and it will show. It is a free tool
 
 body.colorPageOne {
     background-color: #3cb37180;
