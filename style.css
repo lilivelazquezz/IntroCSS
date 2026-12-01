@@ -11,6 +11,16 @@ p { color: green;
    font-size: 20px;
   }
 
+/*background color by page */
+.colorPageOne {
+    background-color: light green;
+}
+.colorPageTwo {
+    background-color: light pink;
+}
+.colorPageThree {
+    background-color: light blue;
+}
 
 /**** animation *****/
 
