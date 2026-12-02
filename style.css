@@ -15,7 +15,13 @@ p { color: green;
 //USE hex color picker. Google it, and it will show. It is a free tool
 
 body.colorPageOne {
-    background-color: #ffa50080;
+  background-image: url("https://www.sfspca.org/wp-content/uploads/2026/12/40d2e55e-9356-43ae-9375-f466a4f584dd.jpg"); /* absolute path */
+  background-size: cover;       /* Scales image to fill the container */
+  background-position: center;  /* Centers the image */
+  background-repeat: no-repeat; /* Prevents tiling */
+  background-color: #ffa50080;   /* Fallback color if image fails to load */
+  height: 100vh;                /* Gives the container height */
+    
 }
 body.colorPageTwo {
     background-color: #ee82ee80;
