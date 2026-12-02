@@ -15,14 +15,15 @@ p { color: green;
 /*USE hex color picker. Google it, and it will show. It is a free tool*/
 
 body.colorPageOne {
-  background-image: url("https://www.sfspca.org/wp-content/uploads/2026/12/40d2e55e-9356-43ae-9375-f466a4f584dd.jpg"); /* absolute path */
-  background-size: cover;       /* Scales image to fill the container */
-  background-position: center;  /* Centers the image */
-  background-repeat: no-repeat; /* Prevents tiling */
-  background-color: #ffa50080;   /* Fallback color if image fails to load */
-  height: 100vh;                /* Gives the container height */
+  animation: colorShift 10s infinite alternate;              /* Gives the container height */
     
 }
+@keyframes colorShift {
+  0%   { background-color: #ff7e5f; }
+  50%  { background-color: #feb47b; }
+  100% { background-color: #86a8e7; }
+}
+
 body.colorPageTwo {
     background-color: #ee82ee80;
 }
