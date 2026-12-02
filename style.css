@@ -12,7 +12,7 @@ p { color: green;
   }
 
 /*background color by page */
-//USE hex color picker. Google it, and it will show. It is a free tool
+/*USE hex color picker. Google it, and it will show. It is a free tool*/
 
 body.colorPageOne {
   background-image: url("https://www.sfspca.org/wp-content/uploads/2026/12/40d2e55e-9356-43ae-9375-f466a4f584dd.jpg"); /* absolute path */
