@@ -1,12 +1,12 @@
 @font-face {
     font-family: "Maguntia";
-    src: url("UnifrakturMaguntia-Regular.ttf") format("ttf");
+    src: url(UnifrakturMaguntia-Regular.ttf);
     font-weight: normal;
     font-style: normal;
 }
 
 h1 {
-    font-family: "Maguntia", sans-serif;
+    font-family: "Maguntia";
 color: blue; 
     font-size: 40px;
    }
