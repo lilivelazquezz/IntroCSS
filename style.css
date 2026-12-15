@@ -1,5 +1,14 @@
-h1 {color: blue; 
-    font-size: 30px;
+@font-face {
+    font-family: "Maguntia";
+    src: url("UnifrakturMaguntia-Regular.ttf") format("ttf");
+    font-weight: normal;
+    font-style: normal;
+}
+
+h1 {
+    font-family: "Maguntia", sans-serif;
+color: blue; 
+    font-size: 40px;
    }
 
 div { background-color: yellow;
